@@ -115,7 +115,7 @@ jobs:
           cp target/${{ matrix.target }}/release/gwm.exe dist/gwm.exe
 
       - name: Upload binary artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: gwm-${{ matrix.platform }}-${{ matrix.arch }}
           path: dist/
